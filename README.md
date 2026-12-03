@@ -18,8 +18,8 @@
 Je me spécialise dans le développement back-end et full-stack, avec un fort intérêt pour l'architecture propre, les bases de données et la sécurité applicative.
 
 - Portfolio en ligne : **[miletic-boris.fr](https://miletic-boris.fr)**
-- Stack principale : **PHP 8 · Symfony · Twig · SQL / SQLite / MariaDB · JavaScript · HTML5 / CSS3**
-- Environnements & outils : **WordPress · Plesk · Git · Tauri · Unity**
+- Stack principale : **PHP 8 · Twig · SQL / SQLite / MariaDB · JavaScript · HTML5 / CSS3 · Bootstrap**
+- Environnements & outils : **WordPress · Plesk · Git · Tauri**
 
 ---
 
@@ -27,11 +27,11 @@ Je me spécialise dans le développement back-end et full-stack, avec un fort in
 
 <p>
   <img src="https://img.shields.io/badge/PHP_8-15161d?style=for-the-badge&logo=php&logoColor=2b3fff" alt="PHP 8" />
-  <img src="https://img.shields.io/badge/Symfony-15161d?style=for-the-badge&logo=symfony&logoColor=f6f7f9" alt="Symfony" />
   <img src="https://img.shields.io/badge/Twig-15161d?style=for-the-badge&logo=twig&logoColor=1f9d55" alt="Twig" />
   <img src="https://img.shields.io/badge/SQLite_%2F_MySQL-15161d?style=for-the-badge&logo=sqlite&logoColor=2b3fff" alt="SQL" />
   <img src="https://img.shields.io/badge/JavaScript-15161d?style=for-the-badge&logo=javascript&logoColor=f7df1e" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5_%2F_CSS3-15161d?style=for-the-badge&logo=html5&logoColor=2b3fff" alt="HTML/CSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-15161d?style=for-the-badge&logo=bootstrap&logoColor=7952b3" alt="Bootstrap" />
   <img src="https://img.shields.io/badge/WordPress-15161d?style=for-the-badge&logo=wordpress&logoColor=f6f7f9" alt="WordPress" />
   <img src="https://img.shields.io/badge/Git-15161d?style=for-the-badge&logo=git&logoColor=2b3fff" alt="Git" />
 </p>
