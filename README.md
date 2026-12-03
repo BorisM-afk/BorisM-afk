@@ -19,11 +19,11 @@ Je me spécialise dans le développement back-end et full-stack, avec un fort in
 
 - Portfolio en ligne : **[miletic-boris.fr](https://miletic-boris.fr)**
 - Stack principale : **PHP 8 · Symfony · Twig · SQL / SQLite / MariaDB · JavaScript · HTML5 / CSS3**
-- Environnements & outils : **WordPress · Docker / Plesk · Git · Tauri · Unity**
+- Environnements & outils : **WordPress · Plesk · Git · Tauri · Unity**
 
 ---
 
-### Stack technique
+### Stack technique & IA
 
 <p>
   <img src="https://img.shields.io/badge/PHP_8-15161d?style=for-the-badge&logo=php&logoColor=2b3fff" alt="PHP 8" />
@@ -35,6 +35,17 @@ Je me spécialise dans le développement back-end et full-stack, avec un fort in
   <img src="https://img.shields.io/badge/WordPress-15161d?style=for-the-badge&logo=wordpress&logoColor=f6f7f9" alt="WordPress" />
   <img src="https://img.shields.io/badge/Git-15161d?style=for-the-badge&logo=git&logoColor=2b3fff" alt="Git" />
 </p>
+
+**Outils & workflow IA :**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-15161d?style=for-the-badge&logo=anthropic&logoColor=2b3fff" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-15161d?style=for-the-badge&logo=googlegemini&logoColor=2b3fff" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Antigravity-2b3fff?style=for-the-badge&logoColor=f6f7f9" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Perplexity-15161d?style=for-the-badge&logo=perplexity&logoColor=f6f7f9" alt="Perplexity" />
+</p>
+
+- Usage occasionnel : **GitHub Copilot**, **Microsoft Copilot**
 
 ---
 
