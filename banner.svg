@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Boris Miletic - Développeur Web BUT MMI2 DWEB">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#c6ccd5" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" rx="10" fill="#e6e9ed"/>
+  <rect width="1200" height="280" rx="10" fill="url(#grid)"/>
+  <rect x="0" y="0" width="10" height="280" rx="4" fill="#2b3fff"/>
+
+  <rect x="52" y="42" width="248" height="32" rx="16" fill="#f6f7f9" stroke="#c6ccd5" stroke-width="1"/>
+  <circle cx="72" cy="58" r="5.5" fill="#1f9d55"/>
+  <text x="88" y="63" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#15161d">BUT MMI2 DWEB · ALTERNANCE</text>
+
+  <text x="52" y="138" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.5" fill="#15161d">BORIS MILETIC</text>
+  <text x="54" y="182" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="500" fill="#5a606e">Développeur Web Full-Stack en formation · PHP, Symfony, Twig, SQL &amp; JS</text>
+
+  <rect x="52" y="214" width="210" height="36" rx="8" fill="#15161d"/>
+  <text x="157" y="237" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#f6f7f9">miletic-boris.fr</text>
+
+  <rect x="276" y="214" width="175" height="36" rx="8" fill="#2b3fff"/>
+  <text x="363" y="237" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#f6f7f9">Haguenau / Alsace</text>
+</svg>
